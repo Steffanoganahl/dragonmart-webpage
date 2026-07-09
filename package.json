@@ -1,0 +1,20 @@
+{
+  "name": "dragonmart",
+  "version": "1.0.0",
+  "description": "E-commerce medieval - Dragones y artículos de magia (año 1342)",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "seed": "node server/seed/seedData.js"
+  },
+  "keywords": ["ecommerce", "medieval", "mongodb", "express"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "mongodb": "^6.9.0"
+  }
+}
